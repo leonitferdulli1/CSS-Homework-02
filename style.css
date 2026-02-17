@@ -1,0 +1,315 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+html {
+  font-size: 16px;
+}
+
+body {
+  background-color: rgb(6, 153, 252);
+  color: purple;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 700;
+}
+
+button {
+  font-weight: 500;
+}
+
+div.container {
+  display: flex;
+  justify-content: space-between;
+}
+
+div.square-one {
+  /* float: left;
+    display: inline-block; */
+  text-align: center;
+  border: 2px solid black;
+  width: 300px;
+  height: 300px;
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    Arial,
+    sans-serif;
+}
+
+div.square-two {
+  /* display: inline-block;*/
+  text-align: center;
+  border: 2px solid black;
+  width: 300px;
+  height: 300px;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+div.square-three {
+  /* float: right;
+    display: inline-block; */
+  text-align: center;
+  border: 2px solid black;
+  width: 300px;
+  height: 300px;
+  font-family:
+    Courier New,
+    Courier,
+    monospace;
+}
+
+.card-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.card-one {
+  text-align: center;
+  background-color: grey;
+  border: 2px solid black;
+  font-size: 20px;
+}
+
+.card-two {
+  text-align: center;
+  background-color: grey;
+  border: 2px solid black;
+  font-size: 1.5rem;
+}
+
+.mini-pricing-block {
+  display: flex;
+  justify-content: center;
+}
+
+.plan-badge {
+  border: 2px solid rgb(228, 197, 197);
+  border-radius: 10px;
+  background-color: rgb(228, 197, 197);
+  text-align: left;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.plan-name {
+  text-align: center;
+  font-weight: 700;
+}
+
+.pricing-block-paragraph {
+  text-align: center;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.pricing-block-features {
+  font-weight: 400;
+}
+
+.other-plan-badge {
+  border: 2px solid rgb(190, 1, 1);
+  border-radius: 10px;
+  background-color: rgb(177, 243, 138);
+  text-align: left;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.other-plan-name {
+  text-align: center;
+  font-weight: 700;
+}
+
+.other-pricing-block-paragraph {
+  text-align: center;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.other-.pricing-block-features {
+  font-weight: 400;
+}
+
+.line-height-paragraph {
+  border: 1px solid black;
+  border-radius: 5px;
+  line-height: 1;
+}
+
+.line-height-paragraph-two {
+  border: 1px solid black;
+  border-radius: 5px;
+  line-height: 1.4;
+}
+
+.line-height-paragraph-three {
+  border: 1px solid black;
+  border-radius: 5px;
+  line-height: 1.8;
+}
+
+label {
+  color: black;
+  font-weight: bolder;
+}
+
+.header-button {
+  letter-spacing: -0, 5px;
+}
+
+.button-paragraph {
+  word-spacing: 2px;
+}
+
+.button-click {
+  background-color: rgb(46, 190, 166);
+  border: 2px solid black;
+  border-radius: 5px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.g-fonts-container {
+  text-align: center;
+  border: 1px solid black;
+  font-family: "Inter", sans-serif;
+}
+
+.g-fonts-header {
+  font-weight: 700;
+}
+
+.g-fonts-paragraph {
+  font-weight: 400;
+}
+
+.g-fonts-button {
+  font-weight: 500;
+}
+
+.hero-heading-div {
+  text-align: center;
+  background-color: #5f9ea0;
+}
+
+.hero-heading-one {
+  text-shadow: 8px 6px #5b8b8dbe;
+}
+
+.hero-heading-two {
+  text-shadow: 10px 5px black;
+}
+
+.button-div {
+  display: flex;
+  justify-content: space-between;
+}
+
+.button-primary:hover {
+  background-color: grey;
+  color: lightgray;
+}
+
+.button-primary:focus {
+  color: yellow;
+}
+
+.button-primary:active {
+  color: green;
+}
+
+.button-secondary {
+  background-color: greenyellow;
+}
+
+.button-secondary:hover {
+  border: solid violet;
+}
+
+.button-secondary:focus {
+  border: solid blue;
+}
+
+.button-secondary:active {
+  border: solid green;
+}
+
+.button-danger {
+  background-color: red;
+}
+
+.button-danger:hover {
+  border: rgb(64, 196, 236);
+}
+
+.button-danger:focus {
+  border: rgb(80, 1, 1);
+}
+
+.button-danger:active {
+  border: rgb(36, 5, 5);
+}
+
+.link {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+a:link {
+  background-color: teal;
+  border: 2px solid beige;
+  border-radius: 5px;
+}
+
+a:hover {
+  background-color: midnightblue;
+  border: 2px solid purple;
+}
+
+a:visited {
+  border: 2px solid red;
+}
+
+a:active {
+  border: 2px solid black;
+  background-color: mediumorchid;
+}
+
+.a-link-button {
+  border: transparent;
+  border-radius: 5px;
+}
+
+.paragraph-line-styling::first-letter {
+  font-size: 50px;
+  font-weight: 800;
+}
+
+.paragraph-line-styling::first-line {
+  letter-spacing: 5px;
+  text-transform: capitalize;
+  font-weight: 600;
+}
+
+.checkbox-div {
+  display: flex;
+  justify-content: center;
+}
+
+input {
+  float: right;
+}
+
+input:checked + span {
+  text-decoration: line-through;
+  font-weight: 500;
+}
